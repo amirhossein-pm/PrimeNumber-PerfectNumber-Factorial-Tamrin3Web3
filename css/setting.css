@@ -1,0 +1,62 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+body {
+  font-family: sans-serif;
+  background-color: #11224e;
+  padding: 20px;
+  display: flex;
+  flex-flow: column nowrap;
+  gap: 20px;
+  justify-content: center;
+  align-items: center;
+  margin: 100px auto;
+}
+.number {
+  width: fit-content;
+  padding: 20px;
+  border-radius: 16px;
+  color: black;
+  font-weight: bold;
+  text-align: center;
+}
+.prime {
+  background-color: #f87b1b;
+  transition: 500ms;
+  &:hover {
+    transform: scale(95%);
+    background-color: #2b2b2b;
+    color: white;
+    box-shadow: 5px 5px 25px black;
+  }
+}
+.perfect {
+  background-color: #cbd99b;
+  color: black;
+  transition: 500ms;
+  &:hover {
+    transform: scale(95%);
+    background-color: red;
+    color: white;
+    box-shadow: 5px 5px 25px black;
+  }
+}
+.factorial {
+  background-color: #77bef0;
+  padding: 20px;
+  border-radius: 16px;
+  text-align: center;
+  font-size: 18px;
+  font-weight: bold;
+  color: navy;
+
+  box-sizing: border-box;
+  transition: 500ms;
+  &:hover {
+    background-color: crimson;
+    color: white;
+    transform: scale(95%);
+    box-shadow: 5px 5px 25px black;
+  }
+}
